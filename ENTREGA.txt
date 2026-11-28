@@ -1,0 +1,63 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           TRABAJO INTEGRADOR FINAL — CLON DE SLACK              ║
+║                     Full-Stack: React + Express                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Alumno: Fabri G.
+Fecha de entrega: 28/11/2026
+
+──────────────────────────────────────────────────────────────────
+  REPOSITORIO GITHUB
+──────────────────────────────────────────────────────────────────
+
+  Repositorio (Backend + Frontend):
+  https://github.com/FabriG05/Trabajo-Final-Slack
+
+  Backend (carpeta /Backend):
+  https://github.com/FabriG05/Trabajo-Final-Slack/tree/main/Backend
+
+  Frontend (carpeta /Frontend):
+  https://github.com/FabriG05/Trabajo-Final-Slack/tree/main/Frontend
+
+──────────────────────────────────────────────────────────────────
+  DESPLIEGUES PÚBLICOS
+──────────────────────────────────────────────────────────────────
+
+  Frontend (Web):
+  https://trabajo-final-slack.vercel.app
+
+  Backend (API REST):
+  https://trabajo-final-slack-backend.vercel.app
+
+  Documentación interactiva (Swagger UI):
+  https://trabajo-final-slack-backend.vercel.app/api-docs
+
+──────────────────────────────────────────────────────────────────
+  DOCUMENTACIÓN
+──────────────────────────────────────────────────────────────────
+
+  README principal:
+  https://github.com/FabriG05/Trabajo-Final-Slack/blob/main/README.md
+
+  README Backend (endpoints, arquitectura, Socket.IO, variables):
+  https://github.com/FabriG05/Trabajo-Final-Slack/blob/main/Backend/README.md
+
+  README Frontend (rutas, componentes, funcionalidades):
+  https://github.com/FabriG05/Trabajo-Final-Slack/blob/main/Frontend/README.md
+
+  Colección Postman:
+  https://github.com/FabriG05/Trabajo-Final-Slack/tree/main/Backend/postman/collections
+
+  Reporte QA (61/61 tests pasados):
+  https://github.com/FabriG05/Trabajo-Final-Slack/blob/main/Backend/postman/REPORT.md
+
+──────────────────────────────────────────────────────────────────
+  TECNOLOGÍAS UTILIZADAS
+──────────────────────────────────────────────────────────────────
+
+  Frontend : React 19 + Vite 8 + React Router 7 + Socket.IO Client
+  Backend  : Node.js 20 + Express 5 + MongoDB/Mongoose 9 + Socket.IO 4
+  Seguridad: JWT + bcrypt + Nodemailer + Rate Limiting
+  Deploy   : Vercel (Frontend y Backend)
+
+══════════════════════════════════════════════════════════════════
