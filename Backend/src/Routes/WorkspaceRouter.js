@@ -13,6 +13,7 @@ import {
 } from '../Controllers/WorkspaceControllers.js'
 import authMiddleware from '../Middlewares/AuthMiddleware.js'
 import workspaceMiddleware from '../Middlewares/WorkspaceMiddelware.js'
+import { validateBody } from '../Middlewares/ValidationMiddleware.js'
 import channelRouter from './ChannelRouter.js'
 import {
     getActivity,
@@ -37,7 +38,7 @@ const workspaceRouter = express.Router()
 
 workspaceRouter.get('/', authMiddleware, getAllWorkspaces)
 
-workspaceRouter.post('/', authMiddleware, createWorkspace)
+workspaceRouter.post('/', authMiddleware, validateBody([{ field: 'name', minLength: 2 }]), createWorkspace)
 
 workspaceRouter.get(
     '/:workspace_id',
@@ -78,6 +79,7 @@ workspaceRouter.put(
     "/:workspace_id/members/:member_id/role",
     authMiddleware,
     workspaceMiddleware(['Owner', 'Admin']),
+    validateBody([{ field: 'role', enum: ['Owner', 'Admin', 'User'] }]),
     updateWorkspaceMemberRole
 )
 
@@ -90,6 +92,7 @@ workspaceRouter.put(
 workspaceRouter.post(
     "/:workspace_id/join",
     authMiddleware,
+    validateBody(['invitation_token']),
     joinWorkspace
 )
 
@@ -97,6 +100,7 @@ workspaceRouter.post(
     "/:workspace_id/invitations",
     authMiddleware,
     workspaceMiddleware(['Owner', 'Admin']),
+    validateBody(['emails']),
     createInvitations
 )
 

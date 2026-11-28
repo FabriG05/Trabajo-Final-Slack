@@ -1,6 +1,7 @@
 import express from 'express'
 import authMiddleware from '../Middlewares/AuthMiddleware.js'
 import workspaceMiddleware from '../Middlewares/WorkspaceMiddelware.js'
+import { validateBody } from '../Middlewares/ValidationMiddleware.js'
 import {
     getChannels,
     createChannel,
@@ -27,9 +28,9 @@ channelRouter.use(authMiddleware)
 
 channelRouter.get('/', workspaceMiddleware(memberRoles), getChannels)
 
-channelRouter.post('/', workspaceMiddleware(memberRoles), createChannel)
+channelRouter.post('/', workspaceMiddleware(memberRoles), validateBody([{ field: 'name', minLength: 2 }]), createChannel)
 
-channelRouter.put('/:channel_id', workspaceMiddleware(managerRoles), updateChannel)
+channelRouter.put('/:channel_id', workspaceMiddleware(managerRoles), validateBody([{ field: 'name', minLength: 2 }]), updateChannel)
 
 // Only owners and admins can delete a channel (and its messages).
 channelRouter.delete('/:channel_id', workspaceMiddleware(managerRoles), deleteChannel)
