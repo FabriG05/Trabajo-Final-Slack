@@ -41,6 +41,16 @@ Plataforma colaborativa en tiempo real inspirada en **Slack**, desarrollada con 
 
 ---
 
+## 🔗 Despliegue en Producción
+
+| Servicio | URL |
+|---|---|
+| 🌐 **Frontend (Web)** | https://trabajo-final-slack.vercel.app |
+| ⚙️ **Backend (API)** | https://trabajo-final-slack-backend.vercel.app |
+| 📖 **Swagger UI (API Docs)** | https://trabajo-final-slack-backend.vercel.app/api-docs |
+
+---
+
 ## 🛠️ Stack Tecnológico
 
 | Capa | Tecnologías |

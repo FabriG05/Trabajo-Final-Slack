@@ -1,5 +1,8 @@
 # Frontend — Clon de Slack
 
+> **🚀 Producción:** https://trabajo-final-slack.vercel.app  
+> **⚙️ Backend (API):** https://trabajo-final-slack-backend.vercel.app
+
 Frontend moderno, responsivo y de alto rendimiento para el clon de Slack, desarrollado con **React 19**, **Vite** y **React Router**. 
 
 Se conecta con la API REST del backend para operaciones persistentes y utiliza **Socket.IO Client** para garantizar mensajería instantánea, indicadores de escritura en vivo, cambios de presencia y sincronización de canales sin necesidad de recargar la página.

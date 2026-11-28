@@ -1,5 +1,8 @@
 # Backend — Clon de Slack (API REST + Socket.IO)
 
+> **🚀 Producción:** https://trabajo-final-slack-backend.vercel.app  
+> **📖 Swagger UI:** https://trabajo-final-slack-backend.vercel.app/api-docs
+
 Backend robusto para clon de Slack construido con **Node.js + Express 5**, base de datos en **MongoDB (Mongoose)** y comunicación bidireccional en tiempo real con **Socket.IO**. 
 
 Provee un sistema completo de autenticación y autorización (RBAC), gestión de workspaces, membresías, canales, mensajes en tiempo real con soporte de adjuntos y Markdown, mensajería directa privada (DMs), control de lectura, mensajes destacados, búsqueda global y mecanismos de seguridad de nivel de producción (Rate Limiting, Whitelist, Blacklist y Logger de auditoría en base de datos).
