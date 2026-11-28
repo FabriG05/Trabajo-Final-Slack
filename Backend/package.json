@@ -1,7 +1,7 @@
 {
-  "name": "clase-10",
+  "name": "slack-clone-backend",
   "version": "1.0.0",
-  "description": "Proyecto de prueba para conenctarnos a MongoDB",
+  "description": "Backend API REST y servidor Socket.IO para Slack Clone",
   "main": "main.js",
   "scripts": {
     "start": "node ./src/main.js",
