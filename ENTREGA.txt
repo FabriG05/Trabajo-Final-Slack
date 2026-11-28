@@ -3,7 +3,7 @@
 ║                     Full-Stack: React + Express                  ║
 ╚══════════════════════════════════════════════════════════════════╝
 
-Alumno: Fabri G.
+Alumno: Alessandro Fabrizzio Gulle.
 Fecha de entrega: 28/11/2026
 
 ──────────────────────────────────────────────────────────────────
